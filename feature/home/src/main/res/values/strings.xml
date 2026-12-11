@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_all_apps">Todos os apps</string>
+    <string name="home_favorites_hint">Mantenha pressionado um app em Todos os apps para fixá-lo aqui.</string>
+    <string name="home_default_prompt">Torne o Orbit sua tela inicial</string>
+    <string name="home_default_action">Definir</string>
+    <string name="home_launch_error">Não foi possível abrir o app</string>
+    <string name="home_info_error">Não foi possível abrir as informações do app</string>
+    <string name="home_tasks_title">Tarefas</string>
+    <string name="home_task_add">Nova tarefa</string>
+    <string name="home_tasks_empty">Nenhuma tarefa por enquanto. Adicione a primeira.</string>
+    <string name="home_favorites_title">Favoritos</string>
+    <string name="home_task_new_title">Nova tarefa</string>
+    <string name="home_task_edit_title">Editar tarefa</string>
+    <string name="home_task_title_label">O que precisa ser feito?</string>
+    <string name="home_task_title_error">Digite um título para a tarefa.</string>
+    <string name="home_task_description_label">Descrição (opcional)</string>
+    <string name="home_task_priority">Prioridade:</string>
+    <string name="home_task_date">Data</string>
+    <string name="home_task_time">Horário</string>
+    <string name="home_task_clear_date">Remover data e horário</string>
+    <string name="home_task_save">Salvar</string>
+    <string name="home_task_cancel">Cancelar</string>
+    <string name="home_task_edit">Editar</string>
+    <string name="home_task_delete">Excluir</string>
+    <string name="home_task_delete_title">Excluir tarefa?</string>
+    <string name="home_task_delete_message">Deseja excluir "%1$s"?</string>
+</resources>

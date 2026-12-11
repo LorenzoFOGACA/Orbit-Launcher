@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_menu_add_favorite">Adicionar aos favoritos</string>
+    <string name="app_menu_remove_favorite">Remover dos favoritos</string>
+    <string name="app_menu_info">Informações do app</string>
+</resources>

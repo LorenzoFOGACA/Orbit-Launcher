@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drawer_search_hint">Buscar apps</string>
+    <string name="drawer_clear">Limpar</string>
+    <string name="drawer_empty">Nenhum app encontrado</string>
+    <string name="drawer_no_results">Nenhum app corresponde a “%1$s”</string>
+    <string name="drawer_launch_error">Não foi possível abrir o app</string>
+    <string name="drawer_info_error">Não foi possível abrir as informações do app</string>
+</resources>

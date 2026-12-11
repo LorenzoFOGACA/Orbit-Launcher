@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A janela usa a cor de fundo do tema para evitar flash branco na abertura. -->
+    <style name="Theme.Orbit" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/orbit_window_background</item>
+    </style>
+</resources>
